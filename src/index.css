@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Paleta de colores optimizada: Velocidad Pura (Rojo Carrera + Asfalto) */
+:root {
+  /* Fondo claro, limpio y sutil para que resalten las fotos de accesorios */
+  --background: 0 0% 98%;           /* Blanco tiza suave */
+  --foreground: 220 15% 12%;        /* Gris oscuro asfalto */
+  
+  /* Tarjetas de productos y contenedores */
+  --card: 0 0% 100%;                /* Blanco puro */
+  --card-foreground: 220 15% 12%;   /* Gris oscuro asfalto */
+  
+  /* COLOR PRINCIPAL: Rojo Carrera (Llamadas a la acción, botones de compra) */
+  --primary: 353 100% 44%;          /* Rojo vibrante y comercial */
+  --primary-foreground: 0 0% 100%;  /* Texto blanco sobre el botón rojo */
+  
+  /* Elementos secundarios y neutros */
+  --secondary: 210 10% 90%;         /* Gris acero claro */
+  --secondary-foreground: 220 15% 12%;
+  
+  --muted: 210 12% 94%;             /* Gris neutro muy suave */
+  --muted-foreground: 220 8% 42%;
+  
+  --accent: 353 100% 44%;           /* El rojo también acentúa detalles clave */
+  --accent-foreground: 0 0% 100%;
+  
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  
+  /* Bordes y elementos de interfaz */
+  --border: 210 12% 88%;
+  --input: 210 12% 88%;
+  --radius: 0.5rem;
+  
+  /* TIPOGRAFÍA: MuseoModerno para la identidad y títulos; sans-serif limpia para lectura */
+  --font-brand: "MuseoModerno", system-ui, sans-serif;
+}
+
+.dark {
+  /* Fondo oscuro premium (Estilo interfaz de fibra de carbono/asfalto nocturno) */
+  --background: 220 15% 8%;         /* Negro asfalto profundo */
+  --foreground: 0 0% 98%;           /* Texto blanco suave */
+  
+  /* Tarjetas en modo oscuro */
+  --card: 220 15% 12%;              /* Gris oscuro acero */
+  --card-foreground: 0 0% 98%;
+  
+  /* COLOR PRINCIPAL: Rojo Carrera en modo oscuro */
+  --primary: 353 100% 44%;          
+  --primary-foreground: 0 0% 100%;  
+  
+  --secondary: 220 15% 16%;         /* Gris intermedio para botones secundarios */
+  --secondary-foreground: 0 0% 98%;
+  
+  --muted: 220 15% 16%;
+  --muted-foreground: 210 8% 65%;
+  
+  --accent: 353 100% 44%;
+  --accent-foreground: 0 0% 100%;
+  
+  --destructive: 0 62% 40%;
+  --destructive-foreground: 0 0% 100%;
+  
+  --border: 220 15% 20%;            
+  --input: 220 15% 20%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-brand);
+}
+
+/* 💡 RECOMENDACIÓN DE DISEÑO INTERNO:
+   MuseoModerno se ve increíble en títulos pesados (H1, H2, H3).
+   Para las descripciones largas de accesorios, puedes aplicar una clase 
+   de Tailwind como `font-sans` para mejorar la legibilidad si lo notas necesario. */
